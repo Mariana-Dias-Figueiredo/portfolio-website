@@ -1492,6 +1492,18 @@ dialog.cv-dialog {
     max-height: 420px;
 }
 
+/* Book covers: upright and shown in full, side by side even on phones */
+.modal-images.covers {
+    grid-template-columns: 1fr 1fr;
+    max-width: 440px;
+    margin: 0 auto;
+}
+
+.modal-images.covers img {
+    height: auto;
+    aspect-ratio: 2 / 3;
+}
+
 .img-legend {
     font-size: 0.85rem;
     font-style: italic;

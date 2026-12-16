@@ -107,8 +107,10 @@ module.exports = {
         en: "When I need a real-world escape, you'll find me completely absorbed in a good book. My favorite genres are sci-fi, fantasy and romance. Since I got my e-reader, I have no problem deluding myself by saying \"just one more chapter\" and then ending up reading 8 more... but at least it is a healthy addiction, right?",
         pt: "Quando preciso de escapar à realidade, vai encontrar-me completamente absorvida por um bom livro. Os meus géneros preferidos são ficção científica, fantasia e romance. Desde que tenho um leitor de livros digitais, não tenho qualquer problema em enganar-me a mim própria com um \"só mais um capítulo\" e acabar por ler mais oito... mas, pelo menos, é um vício saudável, certo?"
       },
+      bookCovers: true, // shows the images as full, upright book covers
       photos: [
-        { src: "/images/book.webp", caption: { en: "My favorite fantasy book: \"When The Moon Hatched\" by Sarah A. Parker.", pt: "O meu livro de fantasia preferido: \"When The Moon Hatched\", de Sarah A. Parker." } }
+        { src: "/images/book-when-the-moon-hatched.webp", caption: { en: "My favorite fantasy book: \"When The Moon Hatched\" by Sarah A. Parker.", pt: "O meu livro de fantasia preferido: \"When The Moon Hatched\", de Sarah A. Parker." } },
+        { src: "/images/book-red-rising.webp", caption: { en: "My favorite sci-fi book: \"Red Rising\" by Pierce Brown.", pt: "O meu livro de ficção científica preferido: \"Red Rising\", de Pierce Brown." } }
       ]
     },
     {

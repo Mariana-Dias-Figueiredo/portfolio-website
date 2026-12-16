@@ -68,7 +68,7 @@ pageKey: about
             <div class="modal-detail">
                 <h3 id="dialog-{{ hobby.id }}-title">{{ hobby.name | t(lang) }}</h3>
                 <p>{{ hobby.text | t(lang) }}</p>
-                <div class="modal-images{% if hobby.photos | length == 1 %} single{% endif %}">
+                <div class="modal-images{% if hobby.photos | length == 1 %} single{% endif %}{% if hobby.bookCovers %} covers{% endif %}">
                     {%- for photo in hobby.photos %}
                     <figure class="img-container">
                         <img src="{{ photo.src }}" alt="{{ photo.caption | t(lang) }}" loading="lazy">

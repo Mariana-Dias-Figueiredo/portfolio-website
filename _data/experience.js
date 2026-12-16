@@ -11,6 +11,36 @@ module.exports = {
 
   jobs: [
     {
+      role: { en: "Research Fellow", pt: "Bolseira de Investigação" },
+      short: "LEPABE",
+      org: {
+        en: "Laboratory for Process Engineering, Environment, Biotechnology and Energy (LEPABE)",
+        pt: "Laboratório de Engenharia de Processos, Ambiente, Biotecnologia e Energia (LEPABE)"
+      },
+      place: { en: "Porto, Portugal", pt: "Porto, Portugal" },
+      dates: { en: "Dec 2026 – Present", pt: "dez. 2026 – presente" },
+      intro: {
+        en: "Assessing the environmental impacts of a microalgae bioprocess through Life Cycle Assessment (LCA):",
+        pt: "Avaliação dos impactes ambientais de um bioprocesso de microalgas através da Avaliação do Ciclo de Vida (ACV):"
+      },
+      points: [
+        {
+          en: "Carrying out the LCA of the process developed within the project <a href=\"https://phycoferm.com/innovalg-project/\" target=\"_blank\" rel=\"noopener\">INNOVALG</a>, which creates innovative microalgae ingredients for the food and nutraceutical industries.",
+          pt: "Realização da ACV do processo desenvolvido no projeto <a href=\"https://phycoferm.com/innovalg-project/\" target=\"_blank\" rel=\"noopener\">INNOVALG</a>, que cria ingredientes inovadores de microalgas para as indústrias alimentar e nutracêutica."
+        },
+        {
+          en: "Modeling the process in Activity Browser, the graphical interface of the open-source Brightway LCA framework.",
+          pt: "Modelação do processo no Activity Browser, a interface gráfica do Brightway, uma ferramenta <em>open-source</em> de ACV."
+        }
+      ],
+      tags: [
+        { en: "Life Cycle Assessment", pt: "Avaliação do Ciclo de Vida" },
+        { en: "Activity Browser (Brightway)", pt: "Activity Browser (Brightway)" },
+        { en: "Microalgae", pt: "Microalgas" },
+        { en: "Process Modeling", pt: "Modelação de Processos" }
+      ]
+    },
+    {
       role: { en: "MSc Graduate Researcher", pt: "Investigadora (Dissertação de Mestrado)" },
       short: "LEPABE",
       org: {

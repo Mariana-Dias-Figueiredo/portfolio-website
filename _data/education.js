@@ -106,18 +106,18 @@ module.exports = {
       // inProgress: true shows an "In progress" tag here AND the "Currently learning" pill on the home page.
       // When you finish: set it to false, change the date to the end date, and add thumb + certificate.
       id: "gmp",
-      inProgress: true,
+      inProgress: false,
       shortTitle: { en: "Foundations of GMP", pt: "Fundamentos de GMP" },
       shortIssuer: "USP",
-      title: { en: "Foundations of GMP (Good Manufacturing Practices)", pt: "Fundamentos de GMP (Boas Práticas de Fabrico)" },
+      title: { en: "Foundations of GMP: Active Pharmaceutical Ingredient (API)", pt: "Fundamentos de GMP: Substância Ativa Farmacêutica (API)" },
       issuer: { en: "United States Pharmacopeia (USP) · Online", pt: "United States Pharmacopeia (USP) · Online" },
       date: { en: "Nov 2026", pt: "nov. 2026" },
       text: {
-        en: "Self-paced course of 10 modules on Good Manufacturing Practices, based on WHO and PIC/S principles: the standards that ensure medical products are quality-assured and fit for their intended use.",
-        pt: "Curso autónomo de 10 módulos sobre Boas Práticas de Fabrico, baseado nos princípios da OMS e do PIC/S: as normas que asseguram a qualidade dos produtos médicos e a sua adequação ao uso pretendido."
+        en: "Self-paced course on Good Manufacturing Practices (GMP) for active pharmaceutical ingredients. Part of USP's Foundations in GMP online course, based on WHO and PIC/S principles: the standards that ensure medical products are quality-assured and fit for their intended use.",
+        pt: "Curso autónomo sobre Boas Práticas de Fabrico (GMP) de substâncias ativas farmacêuticas. Faz parte do curso online Foundations in GMP da USP, baseado nos princípios da OMS e do PIC/S: as normas que asseguram a qualidade dos produtos médicos e a sua adequação ao uso pretendido."
       },
-      thumb: null,
-      certificate: null
+      thumb: "/images/cert-gmp-api.webp",
+      certificate: "/documents/cert-gmp-api.pdf"
     },
     {
       title: { en: "ThinkBio - Bioengineering Case Study Competition", pt: "ThinkBio - Competição de Case Study em Bioengenharia" },

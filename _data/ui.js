@@ -1,7 +1,7 @@
 // Short interface texts (menu, buttons, footer...) in both languages.
 module.exports = {
   role: { en: "Bioengineer", pt: "Bioengenheira" },
-  location: { en: "Viseu, Portugal", pt: "Viseu, Portugal" },
+  location: { en: "Portugal", pt: "Portugal" },
 
   nav: {
     home: { en: "Home", pt: "Início" },
@@ -74,12 +74,12 @@ module.exports = {
 
   // Text shown by Google and in link previews
   description: {
-    en: "Bioengineer from Viseu, Portugal, with research experience in bioactive peptides, alternative proteins and bioprocess engineering. Open to opportunities across the biotech industry.",
-    pt: "Bioengenheira de Viseu, Portugal, com experiência de investigação em péptidos bioativos, proteínas alternativas e engenharia de bioprocessos. Disponível para oportunidades em toda a indústria biotecnológica."
+    en: "Bioengineer from Portugal, with research experience in bioactive peptides, alternative proteins and bioprocess engineering. Open to opportunities across the biotech industry.",
+    pt: "Bioengenheira em Portugal, com experiência de investigação em péptidos bioativos, proteínas alternativas e engenharia de bioprocessos. Disponível para oportunidades em toda a indústria biotecnológica."
   },
   previewAlt: {
-    en: "Mariana Figueiredo, Bioengineer from Viseu, Portugal",
-    pt: "Mariana Figueiredo, Bioengenheira de Viseu, Portugal"
+    en: "Mariana Figueiredo, Bioengineer from Portugal",
+    pt: "Mariana Figueiredo, Bioengenheira em Portugal"
   },
 
   footer: {
